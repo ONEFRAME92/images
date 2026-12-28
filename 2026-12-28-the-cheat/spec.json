@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "image": "c_whole.jpg",
+   "title": "One of them is about to lose everything"
+  },
+  {
+   "type": "text",
+   "title": "3 quick questions",
+   "body": "You have 10 seconds. Look closely.\n\n1. Who is cheating?\n2. Who is helping?\n3. Who has no idea?\n\nSwipe back if you need another look."
+  },
+  {
+   "type": "detail",
+   "image": "c_ace.jpg",
+   "number": "1",
+   "title": "The man on the left",
+   "body": "He has an ace of diamonds tucked behind his back. Only we can see it."
+  },
+  {
+   "type": "detail",
+   "image": "c_eyes.jpg",
+   "number": "2",
+   "title": "Both women",
+   "body": "Follow their eyes. No one speaks, no one looks at the victim. The glances are the plan."
+  },
+  {
+   "type": "detail",
+   "image": "c_wine.jpg",
+   "title": "Even the wine is a trick",
+   "body": "The maid brings a glass at just the right moment. A little drink, a little distraction."
+  },
+  {
+   "type": "detail",
+   "image": "c_boy.jpg",
+   "number": "3",
+   "title": "The boy in silk",
+   "body": "Expensive clothes, eyes on his cards. He is the only one who thinks this is a game."
+  },
+  {
+   "type": "closing",
+   "image": "c_whole.jpg",
+   "crop": [
+    0,
+    0.05,
+    1,
+    0.97
+   ],
+   "title": "How many did you get right?",
+   "credit": [
+    "Georges de La Tour, The Cheat with the Ace of Diamonds",
+    "Oil on canvas, c. 1635",
+    "Louvre, Paris, via Wikimedia Commons"
+   ]
+  }
+ ]
+}
