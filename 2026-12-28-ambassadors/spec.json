@@ -1,0 +1,8 @@
+{"slides":[
+{"type":"hook","image":"skull.jpg","title":"What is this thing on the floor?","body":"It has puzzled people for almost 500 years."},
+{"type":"full","image":"whole.jpg","caption":"The Ambassadors, 1533. Two rich young men and one strange smear."},
+{"type":"detail","image":"fixed.jpg","title":"It's a skull","body":"Holbein stretched it on purpose. Stand close to the right side of the painting, look back, and it snaps into shape. (Here: digitally corrected.)"},
+{"type":"detail","image":"lute.jpg","title":"Now look at the lute","body":"One string is broken. And in the flute case next to it, one flute is missing. Both are often read as signs of discord."},
+{"type":"text","title":"Why hide death in a portrait?","body":"The two men have everything: money, power, knowledge. The skull says none of it lasts.\n\nThe man on the left had a personal motto: remember you must die."},
+{"type":"closing","image":"whole.jpg","crop":[0,0.02,1,0.7],"title":"Would you have seen the skull?","credit":["Hans Holbein the Younger, The Ambassadors","Oil on oak, 1533","The National Gallery, London, via Wikimedia Commons"]}
+]}

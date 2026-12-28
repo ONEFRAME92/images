@@ -1,0 +1,69 @@
+# OneFrame: how to make one post
+
+Instagram art page @oneframeactive (display name OneFrame). English only. Real art, no AI images.
+Metricool brand id 9338499, timezone Europe/Berlin. All work happens on the branch `posts`.
+
+## 1. Find the slot
+Slots are every 3 hours: 02:15, 05:15, 08:15, 11:15, 14:15, 17:15, 20:15, 23:15 Berlin time.
+Read history.json and getScheduledPosts (today to +2 days). Take the first slot that is at least 20 minutes
+away and has no post. If the next two slots are both filled, stop: nothing to do. Never fill more than one slot per run.
+
+## 2. Pick the artwork
+- Never repeat an artwork in history.json. Do not use the same artist twice within 15 posts.
+- Vary region, century, medium and mood: painting, woodblock print, drawing, botanical and scientific plates, posters, old photographs.
+- It must have details worth zooming into, or a story worth telling. Well-known and forgotten works in turn.
+- No nudity, gore, hate symbols, colonial or racist depictions, or real recent tragedies.
+
+## 3. Check the license (hard rule)
+Open in the cloud browser:
+https://commons.wikimedia.org/w/api.php?action=query&titles=File:NAME&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|Credit|Copyrighted|Restrictions&format=json&formatversion=2
+All must be true, otherwise choose another work:
+- LicenseShortName is "Public domain" or "CC0". Never CC BY, CC BY-SA or anything else.
+- The artist died more than 70 years ago (before 1956), and the work was published before 1931.
+- Restrictions is empty. The picture is a flat reproduction. Photos of sculptures or buildings only if the photo itself is CC0.
+- Unsure? Do not use it.
+
+## 4. Get the picture
+The shell cannot reach Wikimedia; use the cloud browser (mcp__remote-browser__*), which can.
+1. browser_resize 1920x992 in a call of its own, then browser_navigate to
+   https://commons.wikimedia.org/wiki/Special:FilePath/NAME?width=3840 (leave out ?width if the file is smaller).
+2. browser_take_screenshot (whole view) to see where things are. CSS pixels = pixels in that picture / 0.8.
+3. browser_take_screenshot with region=[x0,y0,x1,y1] and scale up to 4: this gives real extra detail.
+   Take one of the whole artwork and one per detail, details about 280x220 CSS pixels or larger.
+The files land in /tmp/claude-tool-results/*/ (newest last). Copy them to a work folder with clear names.
+If a site asks for a human check or refuses, do not work around it; pick another file or stop.
+
+## 5. Pick a format, not the one used last time
+- **3 things you missed**: cover, 3 detail slides with number 1-3, closing
+- **Mystery**: hook (odd close-up), full, detail (the answer), detail, text, closing
+- **The story behind**: cover, full, text, 2 details, closing
+- **Spot it**: hook "Can you find ...?", full, detail (the answer), text, closing
+- **Then you notice**: full, detail, detail, text (what changes once you know), closing
+Invent a new one now and then. 5 to 7 slides. The first slide must make people stop.
+
+## 6. Check the facts
+Use at least two reliable sources, one of them the museum when possible. State interpretations as such ("often read as").
+Look at each picture yourself: the text must match what is visible. No invented quotes. When in doubt, leave it out.
+Write in your own words, never copy sentences from a source.
+
+## 7. Build
+Write spec.json (see the top of tools/build.py and the example in 2026-12-28-ambassadors) and run:
+`python3 tools/build.py WORKDIR/spec.json YYYY-MM-DD-short-name`
+Look at /tmp/oneframe_sheet.png. Fix cut-off subjects, soft pictures, bad line breaks. Simple words, short sentences, no emoji on slides, no dashes as punctuation.
+
+## 8. Caption
+80 to 150 words: a first line that makes people curious, a short story, one surprising fact, one question at the end.
+Then artist, title, year, museum. Then 4 to 6 fitting hashtags. Short paragraphs.
+
+## 9. Save
+In the post folder: 1.jpg ..., spec.json, source.md (artist with life dates, year, museum, Commons link, license, fact sources).
+Add the post to history.json. Commit and `git push origin posts`. Only add files; never delete or rewrite old posts.
+
+## 10. Schedule in Metricool
+Media links must use the commit hash, not the branch name:
+https://raw.githubusercontent.com/ONEFRAME92/images/COMMIT_HASH/FOLDER/1.jpg
+Test each link once with curl (expect 200), then createScheduledPost: network instagram, instagramData.type POST,
+autoPublish true, draft false, alt text per slide, the slot as publicationDate.
+Confirm with getScheduledPosts. If a post from an earlier slot shows an error status, report it.
+
+If Metricool reports a plan limit, a lost connection or any refusal: do not try to get around it. Stop and tell the owner what is needed.
