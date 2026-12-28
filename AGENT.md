@@ -31,6 +31,7 @@ The shell cannot reach Wikimedia; use the cloud browser (mcp__remote-browser__*)
 3. browser_take_screenshot with region=[x0,y0,x1,y1] and scale up to 4: this gives real extra detail.
    Take one of the whole artwork and one per detail, details about 280x220 CSS pixels or larger.
 The files land in /tmp/claude-tool-results/*/ (newest last). Copy them to a work folder with clear names.
+Wikimedia limits fast requests (error 429): load one picture, wait at least 30 seconds, then the next. Never load several in a row.
 If a site asks for a human check or refuses, do not work around it; pick another file or stop.
 
 ## 5. Pick a format, not the one used last time

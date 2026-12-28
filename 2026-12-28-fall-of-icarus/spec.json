@@ -1,0 +1,48 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "image": "i_whole.jpg",
+   "title": "Someone is drowning in this picture"
+  },
+  {
+   "type": "text",
+   "title": "Can you find him?",
+   "body": "Go back and look again.\n\nThe farmer hasn't noticed. The shepherd hasn't noticed. The ship sails on.\n\nSwipe when you give up."
+  },
+  {
+   "type": "detail",
+   "image": "i_legs.jpg",
+   "crop": [
+    0.12,
+    0.0,
+    1,
+    0.84
+   ],
+   "title": "There. Two legs",
+   "body": "This is Icarus. He flew on wings of feathers and wax, came too close to the sun, and fell into the sea."
+  },
+  {
+   "type": "detail",
+   "image": "i_plough.jpg",
+   "title": "And nobody looks up from work",
+   "body": "The biggest figure in the painting is not the hero. It's a farmer in a red shirt, busy with his field."
+  },
+  {
+   "type": "text",
+   "title": "One splash. The day goes on",
+   "body": "The greatest disaster of one life is a tiny detail in everybody else's day.\n\nThat is why people still talk about this picture."
+  },
+  {
+   "type": "closing",
+   "image": "i_whole.jpg",
+   "title": "How long did it take you?",
+   "credit": [
+    "Landscape with the Fall of Icarus",
+    "After Pieter Bruegel the Elder, c. 1560",
+    "Royal Museums of Fine Arts of Belgium, Brussels,",
+    "via Wikimedia Commons"
+   ]
+  }
+ ]
+}

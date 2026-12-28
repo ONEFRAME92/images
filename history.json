@@ -1,4 +1,8 @@
 [
- {"slot":"2026-12-28T02:15","artwork":"The Great Wave off Kanagawa","artist":"Katsushika Hokusai","format":"3 things you missed","folder":"2026-12-28-great-wave"},
- {"slot":"2026-12-28T05:15","artwork":"The Ambassadors","artist":"Hans Holbein the Younger","format":"mystery","folder":"2026-12-28-ambassadors"}
+ {"slot": "2026-12-28T02:15", "artwork": "The Great Wave off Kanagawa", "artist": "Katsushika Hokusai", "format": "3 things you missed", "folder": "2026-12-28-great-wave"},
+ {"slot": "2026-12-28T05:15", "artwork": "The Ambassadors", "artist": "Hans Holbein the Younger", "format": "mystery", "folder": "2026-12-28-ambassadors"},
+ {"slot": "2026-12-28T09:45", "artwork": "Landscape with the Fall of Icarus", "artist": "After Pieter Bruegel the Elder", "format": "spot it", "folder": "2026-12-28-fall-of-icarus"},
+ {"slot": "2026-12-28T11:15", "artwork": "Girl with a Pearl Earring", "artist": "Johannes Vermeer", "format": "one face", "folder": "2026-12-28-pearl-earring"},
+ {"slot": "2026-12-28T13:15", "artwork": "A Sunday on La Grande Jatte", "artist": "Georges Seurat", "format": "quiz", "folder": "2026-12-28-grande-jatte"},
+ {"slot": "2026-12-28T15:15", "artwork": "The Arnolfini Portrait", "artist": "Jan van Eyck", "format": "slow zoom", "folder": "2026-12-28-arnolfini"}
 ]

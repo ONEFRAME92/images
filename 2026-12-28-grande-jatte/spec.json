@@ -1,0 +1,49 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "image": "s_lady.jpg",
+   "title": "She has a pet on a leash. Guess which",
+   "body": "No peeking at the next slides."
+  },
+  {
+   "type": "text",
+   "title": "What is it?",
+   "invert": true,
+   "body": "A. A poodle\n\nB. A cat\n\nC. A monkey\n\nPick one. Then swipe."
+  },
+  {
+   "type": "full",
+   "image": "s_whole.jpg",
+   "caption": "Look for the leash in the bottom right corner."
+  },
+  {
+   "type": "detail",
+   "image": "s_monkey.jpg",
+   "title": "C. A monkey",
+   "body": "It almost disappears into the grass. Seurat added it late, about two years after he had started the painting."
+  },
+  {
+   "type": "detail",
+   "image": "s_girl.jpg",
+   "title": "Now go even closer",
+   "body": "There are hardly any lines. Dots and tiny strokes of pure color sit side by side, and your eye mixes them."
+  },
+  {
+   "type": "text",
+   "title": "Two years for one Sunday",
+   "invert": true,
+   "body": "The canvas is about 3 meters wide.\n\nMany critics disliked it: too stiff, too strange. Seurat died at 31. Today it is one of the most famous paintings in the world."
+  },
+  {
+   "type": "closing",
+   "image": "s_whole.jpg",
+   "title": "Did you get it right?",
+   "credit": [
+    "Georges Seurat, A Sunday on La Grande Jatte",
+    "Oil on canvas, 1884 to 1886",
+    "Art Institute of Chicago, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

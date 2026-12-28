@@ -1,0 +1,75 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "image": "v_eyes.jpg",
+   "title": "Something is missing from this face",
+   "body": "It was there when Vermeer painted her."
+  },
+  {
+   "type": "full",
+   "image": "v_whole.jpg",
+   "caption": "You know her. But look at her eyes again."
+  },
+  {
+   "type": "detail",
+   "image": "v_eyes.jpg",
+   "crop": [
+    0.12,
+    0.3,
+    0.78,
+    0.86
+   ],
+   "number": "1",
+   "title": "Her eyelashes",
+   "body": "Vermeer did paint them. Over 350 years they faded until nobody could see them. Scans found them again."
+  },
+  {
+   "type": "detail",
+   "image": "v_pearl.jpg",
+   "crop": [
+    0.3,
+    0.05,
+    1,
+    0.75
+   ],
+   "number": "2",
+   "title": "Her earring",
+   "body": "There is no hook and no outline. The famous pearl is just a few touches of white paint. Your brain does the rest."
+  },
+  {
+   "type": "detail",
+   "image": "v_whole.jpg",
+   "crop": [
+    0,
+    0.0,
+    1,
+    0.63
+   ],
+   "number": "3",
+   "title": "Her background",
+   "body": "It wasn't always black. She once stood in front of a green curtain. The green paint changed and the curtain vanished."
+  },
+  {
+   "type": "text",
+   "title": "Who was she?",
+   "body": "Nobody knows.\n\nThe Dutch had a word for pictures like this: tronie. Not a portrait of someone famous, but a study of a face, a look, a costume."
+  },
+  {
+   "type": "closing",
+   "image": "v_whole.jpg",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.67
+   ],
+   "title": "What do you see in her look?",
+   "credit": [
+    "Johannes Vermeer, Girl with a Pearl Earring",
+    "Oil on canvas, c. 1665",
+    "Mauritshuis, The Hague, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

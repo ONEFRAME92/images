@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "type": "bleed",
+   "image": "ey_mirror.jpg",
+   "crop": [
+    0.28,
+    0.215,
+    0.77,
+    0.705
+   ],
+   "title": "Who is in this mirror?"
+  },
+  {
+   "type": "bleed",
+   "image": "ey_mirror.jpg",
+   "crop": [
+    0.12,
+    0.02,
+    0.92,
+    0.82
+   ],
+   "title": "Read the wall above it"
+  },
+  {
+   "type": "bleed",
+   "image": "ey_mid.jpg",
+   "title": "Now step back"
+  },
+  {
+   "type": "full",
+   "image": "ey_whole.jpg"
+  },
+  {
+   "type": "text",
+   "title": "The mirror sees more than you",
+   "body": "It shows the couple from behind. And between them, two more people, standing in the doorway.\n\nRight where you are standing now."
+  },
+  {
+   "type": "text",
+   "title": "“Jan van Eyck was here”",
+   "body": "That is what the Latin words on the wall say, with the year 1434.\n\nSo one of the two in the mirror may be the painter himself. Nobody can prove it."
+  },
+  {
+   "type": "closing",
+   "image": "ey_whole.jpg",
+   "crop": [
+    0,
+    0.07,
+    1,
+    0.56
+   ],
+   "title": "Is it him in the mirror?",
+   "credit": [
+    "Jan van Eyck, The Arnolfini Portrait",
+    "Oil on wood, 1434",
+    "The National Gallery, London, via Wikimedia Commons"
+   ]
+  }
+ ]
+}
