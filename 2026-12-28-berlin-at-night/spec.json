@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "type": "bleed",
+   "image": "n_full.jpg",
+   "title": "One city. Two colors."
+  },
+  {
+   "type": "text",
+   "title": "This is Berlin",
+   "body": "Photographed at night from the International Space Station in 2013.\n\nThe Wall had been gone for more than 20 years. Look at the right side again.",
+   "invert": true
+  },
+  {
+   "type": "detail",
+   "image": "n_north.jpg",
+   "number": "1",
+   "title": "Orange is the east",
+   "body": "Many streets here still had sodium lamps, which glow yellow-orange.",
+   "crop": [
+    0.45,
+    0.25,
+    1,
+    0.8
+   ]
+  },
+  {
+   "type": "detail",
+   "image": "n_north.jpg",
+   "number": "2",
+   "title": "White is the west",
+   "body": "Here fluorescent, mercury and gas lamps were common. Their light looks whiter.",
+   "crop": [
+    0,
+    0.3,
+    0.55,
+    0.85
+   ]
+  },
+  {
+   "type": "detail",
+   "image": "n_center.jpg",
+   "number": "3",
+   "title": "The dark hole",
+   "body": "No lamps, no streets: this is Tempelhof, an old airport. It closed in 2008 and is a public park now.",
+   "crop": [
+    0.35,
+    0.55,
+    0.87,
+    0.95
+   ]
+  },
+  {
+   "type": "detail",
+   "image": "n_center.jpg",
+   "number": "4",
+   "title": "The line through the park",
+   "body": "The dark patch is the Tiergarten. The bright line through it runs to the Brandenburg Gate.",
+   "crop": [
+    0.05,
+    0.18,
+    0.58,
+    0.6
+   ]
+  },
+  {
+   "type": "closing",
+   "image": "n_full.jpg",
+   "crop": [
+    0,
+    0.25,
+    1,
+    0.85
+   ],
+   "title": "Would you have seen it?",
+   "credit": [
+    "Berlin from the ISS, Expedition 35, 2013",
+    "Photo: Earth Science and Remote Sensing Unit,",
+    "NASA Johnson Space Center. Public domain"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "image": "m_print.jpg",
+   "title": "This is not the first step on the Moon"
+  },
+  {
+   "type": "text",
+   "title": "So whose is it?",
+   "body": "Neil Armstrong took the first step. No clear photo of that print exists, and it was probably soon trampled.\n\nThis one belongs to Buzz Aldrin. He made it on purpose.",
+   "invert": true
+  },
+  {
+   "type": "detail",
+   "image": "m_print.jpg",
+   "number": "1",
+   "title": "A test, not a souvenir",
+   "body": "Aldrin stepped into fresh soil and photographed the result, so experts on Earth could study the ground.",
+   "crop": [
+    0.15,
+    0.1,
+    0.85,
+    0.62
+   ]
+  },
+  {
+   "type": "detail",
+   "image": "m_print.jpg",
+   "number": "2",
+   "title": "Edges like wet sand",
+   "body": "But there is no water. Moon dust is fine and sharp-edged, so the grains lock together and hold the shape.",
+   "crop": [
+    0.2,
+    0.35,
+    0.75,
+    0.8
+   ]
+  },
+  {
+   "type": "detail",
+   "image": "m_cross.jpg",
+   "number": "3",
+   "title": "What are the small crosses?",
+   "body": "They were engraved on a glass plate inside the camera, in an exact grid. If the film warped, the crosses would show it.",
+   "crop": [
+    0,
+    0.05,
+    1,
+    0.92
+   ]
+  },
+  {
+   "type": "full",
+   "image": "m_full.jpg",
+   "caption": "The whole frame, July 1969"
+  },
+  {
+   "type": "closing",
+   "image": "m_full.jpg",
+   "crop": [
+    0.1,
+    0.35,
+    0.9,
+    0.95
+   ],
+   "title": "Did you think it was Armstrong's?",
+   "credit": [
+    "Apollo 11 bootprint, July 1969",
+    "Photo: Buzz Aldrin, NASA",
+    "Public domain, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

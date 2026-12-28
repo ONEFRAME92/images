@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "image": "s_full.jpg",
+   "title": "Only one kind of thing is in this photo"
+  },
+  {
+   "type": "text",
+   "title": "It is snow. All of it.",
+   "body": "Snow crystals under a microscope, and not one of them is a star.\n\nLet's look closer.",
+   "invert": true
+  },
+  {
+   "type": "full",
+   "image": "s_full.jpg",
+   "caption": "The whole photo, more than 90 years old"
+  },
+  {
+   "type": "detail",
+   "image": "s_hex.jpg",
+   "number": "1",
+   "title": "The perfect one",
+   "body": "A flat plate with six sides. The pattern inside repeats six times, but never exactly."
+  },
+  {
+   "type": "detail",
+   "image": "s_big.jpg",
+   "number": "2",
+   "title": "The odd one",
+   "body": "Also six sides, but three are long and three are short. It almost became a triangle."
+  },
+  {
+   "type": "detail",
+   "image": "s_full.jpg",
+   "number": "3",
+   "title": "The pencil",
+   "body": "A snow crystal can also grow tall instead of flat. This one is a column of ice.",
+   "crop": [
+    0.45,
+    0.19,
+    1,
+    0.68
+   ]
+  },
+  {
+   "type": "text",
+   "title": "He worked with a feather",
+   "body": "Wilson Bentley was a farmer in Vermont. In 1885 he became the first known person to photograph a single snow crystal.\n\nHe moved the crystals with a feather and had to be quick, before they were gone."
+  },
+  {
+   "type": "closing",
+   "image": "s_full.jpg",
+   "title": "Which one would you keep?",
+   "credit": [
+    "Snow crystals, micrograph no. 777",
+    "Photo: Wilson A. Bentley (1865–1931)",
+    "Public domain, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

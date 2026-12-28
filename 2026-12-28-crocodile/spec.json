@@ -1,0 +1,76 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "image": "c_teeth.jpg",
+   "crop": [
+    0,
+    0.1,
+    0.75,
+    0.85
+   ],
+   "title": "Alligator or crocodile?",
+   "body": "One tooth gives it away. Decide before you swipe."
+  },
+  {
+   "type": "detail",
+   "image": "c_tooth.jpg",
+   "number": "1",
+   "title": "This tooth",
+   "body": "The big one that points up, near the front. It is the fourth tooth of the lower jaw."
+  },
+  {
+   "type": "bleed",
+   "image": "c_full.jpg",
+   "crop": [
+    0.08,
+    0,
+    0.62,
+    1
+   ],
+   "title": "Crocodile."
+  },
+  {
+   "type": "text",
+   "title": "The rule",
+   "body": "When a crocodile closes its mouth, that fourth tooth stays visible.\n\nIn an alligator it slides into a socket in the upper jaw and disappears.",
+   "invert": true
+  },
+  {
+   "type": "detail",
+   "image": "c_eye.jpg",
+   "number": "2",
+   "title": "The slit is an ear opening",
+   "body": "Right behind the eye. The nostrils, eyes and ears all sit high on the head, so the rest can stay under water.",
+   "crop": [
+    0.12,
+    0.22,
+    0.78,
+    0.62
+   ]
+  },
+  {
+   "type": "detail",
+   "image": "c_full.jpg",
+   "number": "3",
+   "title": "Built for salt",
+   "body": "Glands on its tongue get rid of extra salt. That is how it can live along the coast.",
+   "crop": [
+    0.5,
+    0.42,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "closing",
+   "image": "c_full.jpg",
+   "title": "Did you get it right?",
+   "credit": [
+    "American crocodile, La Manzanilla, Mexico",
+    "Photo: Tomas Castelazo",
+    "CC0, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

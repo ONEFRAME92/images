@@ -1,0 +1,75 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "image": "y_left.jpg",
+   "crop": [
+    0.3,
+    0.2,
+    1,
+    0.8
+   ],
+   "title": "What paints this edge orange?",
+   "body": "A: rust, B: lava or C: something alive?"
+  },
+  {
+   "type": "full",
+   "image": "y_full.jpg",
+   "caption": "Grand Prismatic Spring, Yellowstone"
+  },
+  {
+   "type": "text",
+   "title": "C. It is alive.",
+   "body": "The orange is a living carpet of microbes that love heat.\n\nThere are so many of them, packed so closely, that you can see them from the air."
+  },
+  {
+   "type": "detail",
+   "image": "y_left.jpg",
+   "number": "1",
+   "title": "Why the middle is blue",
+   "body": "Here the water is too hot for the colorful microbes. Deep, clear water absorbs red light and sends blue back to your eye.",
+   "crop": [
+    0.42,
+    0.3,
+    1,
+    0.72
+   ]
+  },
+  {
+   "type": "detail",
+   "image": "y_left.jpg",
+   "number": "2",
+   "title": "A thermometer in color",
+   "body": "The water cools as it flows outward. Each ring is home to microbes that like that temperature.",
+   "crop": [
+    0.2,
+    0.5,
+    0.85,
+    0.95
+   ]
+  },
+  {
+   "type": "detail",
+   "image": "y_walk.jpg",
+   "number": "3",
+   "title": "Now find the people",
+   "body": "Two tiny dark figures stand by the bench on the walkway. The spring is about 110 meters wide.",
+   "crop": [
+    0,
+    0.3,
+    0.62,
+    1
+   ]
+  },
+  {
+   "type": "closing",
+   "image": "y_full.jpg",
+   "title": "Did you guess right?",
+   "credit": [
+    "Grand Prismatic Spring, Wyoming, USA",
+    "Photo: Jim Peaco, National Park Service",
+    "Public domain, via Wikimedia Commons"
+   ]
+  }
+ ]
+}
