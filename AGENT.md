@@ -8,19 +8,22 @@ The owner ordered a 12-hour series. Slots on 2026-12-28, Berlin time: 05:15, 07:
 Read history.json and getScheduledPosts (today to +2 days). Take the first slot that is at least 20 minutes
 away and has no post. If the next two slots are both filled, stop: nothing to do. Never fill more than one slot per run. Exception: if an earlier run failed and two slots are empty, fill the nearest one first.
 
-## 2. Pick the artwork
-- Never repeat an artwork in history.json. Do not use the same artist twice within 15 posts.
-- Vary region, century, medium and mood: painting, woodblock print, drawing, botanical and scientific plates, posters, old photographs.
-- It must have details worth zooming into, or a story worth telling. Well-known and forgotten works in turn.
-- No nudity, gore, hate symbols, colonial or racist depictions, or real recent tragedies.
+## 2. Pick the picture
+**The owner's rule since 2026-12-28: 90% photography, 10% paintings and other art.** Of every 10 posts, 9 are photos and at most 1 is art. Count in history.json ("kind": "photo" or "art") before choosing.
+- Photo themes, in turn: nature (landscapes, animals, plants, weather, macro), places (coasts, mountains, cities, architecture), objects (technology, tools, structures up close), space, historic photographs.
+- Good sources on Commons: NASA, USGS, NOAA, US National Park Service, US Fish and Wildlife Service, and any photo marked CC0.
+- Never repeat a picture in history.json. Never two posts of the same theme in a row.
+- It must have details worth zooming into, or a story worth telling.
+- No recognizable private people, no nudity, gore, hate symbols, demeaning depictions, or real recent tragedies. No company logos as the main subject.
 
 ## 3. Check the license (hard rule)
 Open in the cloud browser:
 https://commons.wikimedia.org/w/api.php?action=query&titles=File:NAME&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|Credit|Copyrighted|Restrictions&format=json&formatversion=2
 All must be true, otherwise choose another work:
 - LicenseShortName is "Public domain" or "CC0". Never CC BY, CC BY-SA or anything else.
-- The artist died more than 70 years ago (before 1956), and the work was published before 1931.
-- Restrictions is empty. The picture is a flat reproduction. Photos of sculptures or buildings only if the photo itself is CC0.
+- Art: the artist died more than 70 years ago (before 1956), and the work was published before 1931.
+- Photos: marked CC0 by the photographer, or made by a US federal agency (NASA, USGS, NOAA, NPS, USFWS) as part of official work, or the photographer died before 1956. Check that ESA, universities or private contractors are not named as authors: those pictures are often CC BY.
+- Restrictions is empty. Photos of modern sculptures or artworks are not allowed, because the artwork itself may be protected.
 - Unsure? Do not use it.
 
 ## 4. Get the picture
@@ -61,6 +64,9 @@ Look at /tmp/oneframe_sheet.png. Fix cut-off subjects, soft pictures, bad line b
 ## 8. Caption
 80 to 150 words: a first line that makes people curious, a short story, one surprising fact, one question at the end.
 Then artist, title, year, museum. Then 4 to 6 fitting hashtags. Short paragraphs.
+
+## 8b. Second pair of eyes
+Before scheduling, check slides and caption again as if someone else had made them: every sentence true and backed, times of day, left and right, counts, spelling. Fix first, then schedule.
 
 ## 9. Save
 In the post folder: 1.jpg ..., spec.json, source.md (artist with life dates, year, museum, Commons link, license, fact sources).

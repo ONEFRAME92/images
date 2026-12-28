@@ -1,0 +1,54 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "image": "e_moon.jpg",
+   "title": "Nobody planned to take this photo",
+   "body": "It almost didn't happen."
+  },
+  {
+   "type": "full",
+   "image": "e_whole.jpg",
+   "caption": "Earth, seen from the Moon. December 24, 1968."
+  },
+  {
+   "type": "text",
+   "title": "“Hurry”",
+   "body": "Three astronauts are circling the Moon on Apollo 8. Photographing Earth is not in the flight plan.\n\nThen it slides into view. Bill Anders calls for color film. The moment is almost gone."
+  },
+  {
+   "type": "detail",
+   "image": "e_earth.jpg",
+   "title": "This is home",
+   "body": "Oceans, clouds, a little brown land. No human had ever watched it rise like this before."
+  },
+  {
+   "type": "detail",
+   "image": "e_moon.jpg",
+   "crop": [
+    0.3,
+    0.1,
+    1,
+    1
+   ],
+   "title": "Nothing but grey",
+   "body": "No trees, no air, no life. And above it, small and bright, the one place that has all three."
+  },
+  {
+   "type": "closing",
+   "image": "e_whole.jpg",
+   "crop": [
+    0,
+    0.36,
+    1,
+    1
+   ],
+   "title": "What would you say if you saw this?",
+   "credit": [
+    "Earthrise, December 24, 1968",
+    "Photo: NASA / Bill Anders, Apollo 8",
+    "Public domain, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

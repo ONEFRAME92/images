@@ -1,0 +1,63 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "image": "b_green.jpg",
+   "title": "This is not jewelry. What is it?",
+   "body": "Take a guess before you swipe."
+  },
+  {
+   "type": "bleed",
+   "image": "b_whole.jpg",
+   "title": "It's a bee"
+  },
+  {
+   "type": "detail",
+   "image": "b_eye.jpg",
+   "number": "1",
+   "title": "Look into her eye",
+   "body": "It's a grid of thousands of tiny lenses. Each one points in a slightly different direction."
+  },
+  {
+   "type": "detail",
+   "image": "b_dot.jpg",
+   "number": "2",
+   "title": "She has more eyes",
+   "body": "The golden bead on her forehead is an eye too. Bees have five: two big ones and three small ones on top."
+  },
+  {
+   "type": "detail",
+   "image": "b_green.jpg",
+   "crop": [
+    0,
+    0,
+    0.6,
+    0.6
+   ],
+   "number": "3",
+   "title": "Feathers? No, hair",
+   "body": "Bee hair is branched, almost like tiny feathers. That helps pollen stick to it."
+  },
+  {
+   "type": "text",
+   "title": "The studio is a cooler",
+   "body": "These photos come from a US government lab that studies wild bees.\n\nThe flash is softened by a simple styrofoam cooler. Many shots with different focus are merged into one sharp picture."
+  },
+  {
+   "type": "closing",
+   "image": "b_whole.jpg",
+   "crop": [
+    0,
+    0.05,
+    1,
+    0.72
+   ],
+   "title": "What was your first guess?",
+   "credit": [
+    "Agapostemon virescens, a green sweat bee",
+    "Photo: USGS Bee Inventory and Monitoring Lab, 2016",
+    "Public domain, via Wikimedia Commons"
+   ]
+  }
+ ]
+}
