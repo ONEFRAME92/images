@@ -7,6 +7,7 @@ Slide types (all optional keys in brackets):
   detail   image, title, body [number, crop]    close-up + headline + text
   text     title, body [invert]                 text-only magazine page
   full     image [caption]                      whole artwork, uncropped, on black
+  bleed    image [title, crop]                  picture fills the slide, short label below
   closing  image, title, credit:[lines] [crop]  whole picture + question + credit
 crop = [x0,y0,x1,y1] in fractions of the picture. invert = true: black on white.
 Exits with an error if text does not fit or a picture is too small."""
@@ -59,6 +60,9 @@ def slide(s):
     if t=='full':
         c=f'<p style="font-size:30px;text-align:center">{E(s.get("caption"))}</p>' if s.get('caption') else ''
         return f'<div class="p{w}" style="align-items:center;justify-content:center;gap:36px">{img(s,1080,1200,True)}{c}</div>'
+    if t=='bleed':
+        c=f'<div style="height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 60px;gap:40px"><h1 style="font-size:46px;letter-spacing:-1px">{E(s.get("title"))}</h1>{BR}</div>'
+        return f'<div class="p{w}">{img(s,1080,1200)}{c}</div>'
     if t=='closing':
         cr=''.join(f'<div>{E(l)}</div>' for l in s['credit'])
         return f'<div class="p w">{img(s,1080,720)}<div class="t">{H(s,104)}<div class="cr">{cr}</div></div></div>'

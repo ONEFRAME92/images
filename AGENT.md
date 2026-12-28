@@ -4,9 +4,9 @@ Instagram art page @oneframeactive (display name OneFrame). English only. Real a
 Metricool brand id 9338499, timezone Europe/Berlin. All work happens on the branch `posts`.
 
 ## 1. Find the slot
-Slots are every 3 hours: 02:15, 05:15, 08:15, 11:15, 14:15, 17:15, 20:15, 23:15 Berlin time.
+The owner ordered a 12-hour series. Slots on 2026-12-28, Berlin time: 05:15, 07:15, 09:15, 11:15, 13:15, 15:15. After the last slot the series is over: create nothing until the owner orders more.
 Read history.json and getScheduledPosts (today to +2 days). Take the first slot that is at least 20 minutes
-away and has no post. If the next two slots are both filled, stop: nothing to do. Never fill more than one slot per run.
+away and has no post. If the next two slots are both filled, stop: nothing to do. Never fill more than one slot per run. Exception: if an earlier run failed and two slots are empty, fill the nearest one first.
 
 ## 2. Pick the artwork
 - Never repeat an artwork in history.json. Do not use the same artist twice within 15 posts.
@@ -39,7 +39,13 @@ If a site asks for a human check or refuses, do not work around it; pick another
 - **The story behind**: cover, full, text, 2 details, closing
 - **Spot it**: hook "Can you find ...?", full, detail (the answer), text, closing
 - **Then you notice**: full, detail, detail, text (what changes once you know), closing
-Invent a new one now and then. 5 to 7 slides. The first slide must make people stop.
+- **Slow zoom**: 5 to 6 `bleed` slides of the same work, each closer than the last, from the tiny detail outwards or inwards, short label on each, then closing. The viewer must swipe to understand.
+- **Quiz**: hook with a question, text slide with options A, B, C, full (look again), detail (the answer), text (why), closing "Did you get it?"
+- **10-second test**: full "Look for 10 seconds", text with 3 questions about the picture, 3 details with the answers, closing "How many did you get?"
+- **One face**: hook on a face or a pair of eyes, text (who was this?), full, detail, closing
+
+The aim is time spent on the post: open a question on slide 1, answer it late, give a reason to swipe back. Never bait with something the post does not deliver.
+Use a different format for every post in the series. 5 to 7 slides. The first slide must make people stop.
 
 ## 6. Check the facts
 Use at least two reliable sources, one of them the museum when possible. State interpretations as such ("often read as").
