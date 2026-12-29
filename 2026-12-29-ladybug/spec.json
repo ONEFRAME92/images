@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "type": "bleed",
+   "image": "l_full.jpg",
+   "crop": [
+    0.2,
+    0.05,
+    1,
+    1
+   ],
+   "title": "Almost ready for takeoff"
+  },
+  {
+   "type": "detail",
+   "image": "l_bug.jpg",
+   "number": "1",
+   "title": "These are not its wings",
+   "body": "The red shells are only covers. They protect what is folded underneath."
+  },
+  {
+   "type": "detail",
+   "image": "l_bug.jpg",
+   "crop": [
+    0.2,
+    0.02,
+    0.72,
+    0.55
+   ],
+   "number": "2",
+   "title": "This is a wing",
+   "body": "See the clear, crumpled part behind the shell? That is a real wing, still folded."
+  },
+  {
+   "type": "text",
+   "title": "As fast as a blink",
+   "invert": true,
+   "body": "A ladybug can unfold its wings in about 0.1 seconds.\n\nThe folds could inspire better umbrellas and even satellites."
+  },
+  {
+   "type": "closing",
+   "image": "l_full.jpg",
+   "crop": [
+    0.1,
+    0.2,
+    1,
+    0.85
+   ],
+   "title": "Did you know they fold?",
+   "credit": [
+    "Harmonia axyridis, Quebec, Canada, 2023",
+    "Photo: Wilfredo Rodríguez (Wilfredor)",
+    "CC0, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

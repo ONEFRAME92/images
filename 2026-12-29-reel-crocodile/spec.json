@@ -1,0 +1,75 @@
+{
+ "seed": 2,
+ "scenes": [
+  {
+   "image": "c_teeth.jpg",
+   "title": "Alligator or crocodile?",
+   "a": [
+    0,
+    0.05,
+    0.7,
+    0.95
+   ],
+   "b": [
+    0.02,
+    0.15,
+    0.55,
+    0.85
+   ],
+   "sec": 1.9
+  },
+  {
+   "image": "c_tooth.jpg",
+   "title": "Look at this tooth.",
+   "a": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "b": [
+    0.12,
+    0.15,
+    0.82,
+    0.88
+   ],
+   "sec": 1.5
+  },
+  {
+   "image": "c_teeth.jpg",
+   "title": "It's a crocodile.",
+   "a": [
+    0,
+    0,
+    0.75,
+    1
+   ],
+   "b": [
+    0.1,
+    0,
+    0.85,
+    1
+   ],
+   "sec": 2.4,
+   "body": "An alligator would hide that tooth."
+  },
+  {
+   "image": "c_full.jpg",
+   "title": "Who mixes them up?",
+   "a": [
+    0.05,
+    0,
+    0.6,
+    1
+   ],
+   "b": [
+    0.25,
+    0,
+    0.85,
+    1
+   ],
+   "sec": 1.9,
+   "body": "Send this to them."
+  }
+ ]
+}

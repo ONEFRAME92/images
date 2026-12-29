@@ -1,0 +1,57 @@
+{
+ "seed": 0,
+ "scenes": [
+  {
+   "image": "y_left.jpg",
+   "title": "What paints this orange?",
+   "a": [
+    0.2,
+    0.2,
+    0.9,
+    0.9
+   ],
+   "b": [
+    0.25,
+    0.35,
+    0.8,
+    0.85
+   ],
+   "sec": 1.9
+  },
+  {
+   "image": "y_full.jpg",
+   "title": "It is alive.",
+   "a": [
+    0.2,
+    0,
+    0.8,
+    1
+   ],
+   "b": [
+    0.15,
+    0,
+    0.75,
+    1
+   ],
+   "sec": 2.1,
+   "body": "Microbes that love hot water."
+  },
+  {
+   "image": "y_right.jpg",
+   "title": "Now find the people.",
+   "a": [
+    0,
+    0.1,
+    1,
+    1
+   ],
+   "b": [
+    0.0,
+    0.6,
+    0.45,
+    1
+   ],
+   "sec": 3.2
+  }
+ ]
+}

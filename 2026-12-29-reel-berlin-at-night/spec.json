@@ -1,0 +1,76 @@
+{
+ "seed": 1,
+ "scenes": [
+  {
+   "image": "n_full.jpg",
+   "title": "One city. Why two colors?",
+   "a": [
+    0,
+    0.1,
+    1,
+    0.95
+   ],
+   "b": [
+    0.1,
+    0.2,
+    0.9,
+    0.8
+   ],
+   "sec": 1.9
+  },
+  {
+   "image": "n_north.jpg",
+   "title": "Orange: the old East",
+   "a": [
+    0.35,
+    0.1,
+    1,
+    1
+   ],
+   "b": [
+    0.45,
+    0.2,
+    1,
+    0.9
+   ],
+   "sec": 1.7,
+   "body": "Sodium street lamps."
+  },
+  {
+   "image": "n_north.jpg",
+   "title": "White: the old West",
+   "a": [
+    0,
+    0.1,
+    0.65,
+    1
+   ],
+   "b": [
+    0,
+    0.2,
+    0.55,
+    0.9
+   ],
+   "sec": 1.7,
+   "body": "Other lamps, whiter light."
+  },
+  {
+   "image": "n_full.jpg",
+   "title": "Do you know a Berliner?",
+   "a": [
+    0.2,
+    0.3,
+    0.8,
+    0.75
+   ],
+   "b": [
+    0,
+    0.05,
+    1,
+    1
+   ],
+   "sec": 2.3,
+   "body": "Send them their city from space."
+  }
+ ]
+}

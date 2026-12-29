@@ -1,0 +1,75 @@
+{
+ "seed": 3,
+ "scenes": [
+  {
+   "image": "m_full.jpg",
+   "title": "Not the first step on the Moon",
+   "a": [
+    0,
+    0.05,
+    1,
+    1
+   ],
+   "b": [
+    0.25,
+    0.4,
+    0.8,
+    0.9
+   ],
+   "sec": 2.1
+  },
+  {
+   "image": "m_print.jpg",
+   "title": "It's Buzz Aldrin's boot.",
+   "a": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "b": [
+    0.12,
+    0.1,
+    0.82,
+    0.85
+   ],
+   "sec": 1.8
+  },
+  {
+   "image": "m_print.jpg",
+   "title": "He did it on purpose.",
+   "a": [
+    0.15,
+    0.1,
+    0.75,
+    0.6
+   ],
+   "b": [
+    0.15,
+    0.35,
+    0.75,
+    0.85
+   ],
+   "sec": 2.1,
+   "body": "A test of the soil for scientists."
+  },
+  {
+   "image": "m_full.jpg",
+   "title": "Who would get this wrong?",
+   "a": [
+    0.2,
+    0.35,
+    0.8,
+    0.9
+   ],
+   "b": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "sec": 2,
+   "body": "Send it to them."
+  }
+ ]
+}

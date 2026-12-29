@@ -1,0 +1,63 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "image": "j_full.jpg",
+   "crop": [
+    0.245,
+    0.02,
+    0.7,
+    0.5
+   ],
+   "title": "How many eyes does it have?",
+   "body": "You can see four. That is not the answer."
+  },
+  {
+   "type": "text",
+   "title": "Eight.",
+   "body": "Four look forward. The other four sit further back on the head, where this photo does not show them.\n\nTogether they see almost all the way around."
+  },
+  {
+   "type": "detail",
+   "image": "j_face.jpg",
+   "crop": [
+    0.18,
+    0.02,
+    0.82,
+    0.52
+   ],
+   "number": "1",
+   "title": "The big two see detail",
+   "body": "They work a bit like small telescopes. The smaller eyes watch for movement."
+  },
+  {
+   "type": "detail",
+   "image": "j_full.jpg",
+   "crop": [
+    0.05,
+    0.3,
+    0.95,
+    1
+   ],
+   "number": "2",
+   "title": "It jumps with pressure",
+   "body": "No big leg muscles like a grasshopper. It pumps body fluid into its legs, and they snap straight."
+  },
+  {
+   "type": "closing",
+   "image": "j_full.jpg",
+   "crop": [
+    0.1,
+    0,
+    0.95,
+    0.8
+   ],
+   "title": "Cute or scary?",
+   "credit": [
+    "Jumping spider, species unknown, 2018",
+    "Photo: USGS Bee Inventory and Monitoring Lab",
+    "Public domain, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "seed": 2,
+ "scenes": [
+  {
+   "image": "b_green.jpg",
+   "title": "Is this jewelry?",
+   "a": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "b": [
+    0.25,
+    0.2,
+    0.8,
+    0.8
+   ],
+   "sec": 1.8
+  },
+  {
+   "image": "b_whole.jpg",
+   "title": "It's a bee.",
+   "a": [
+    0.2,
+    0.1,
+    0.8,
+    0.8
+   ],
+   "b": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "sec": 1.9
+  },
+  {
+   "image": "b_dot.jpg",
+   "title": "That dot is an eye.",
+   "a": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "b": [
+    0.15,
+    0.15,
+    0.85,
+    0.85
+   ],
+   "sec": 2.0,
+   "body": "Bees have five of them."
+  },
+  {
+   "image": "b_whole.jpg",
+   "title": "Who guessed jewelry?",
+   "a": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "b": [
+    0.15,
+    0.1,
+    0.85,
+    0.8
+   ],
+   "sec": 1.9,
+   "body": "Send it and find out."
+  }
+ ]
+}
