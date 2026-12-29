@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "type": "hook",
+   "image": "g_head.jpg",
+   "crop": [
+    0.1,
+    0,
+    1,
+    0.82
+   ],
+   "title": "This iguana has a third eye",
+   "body": "You can't see it here. Guess where it sits."
+  },
+  {
+   "type": "text",
+   "title": "On top of its head",
+   "body": "It looks like a pale scale. It can't make out shapes or colors, but it senses light and movement.\n\nThat helps when a hungry bird flies over."
+  },
+  {
+   "type": "detail",
+   "image": "g_head.jpg",
+   "crop": [
+    0,
+    0.25,
+    0.55,
+    0.65
+   ],
+   "number": "1",
+   "title": "This is its ear",
+   "body": "The brown oval is the eardrum. It sits right on the surface, with no outer ear around it."
+  },
+  {
+   "type": "detail",
+   "image": "g_head.jpg",
+   "crop": [
+    0.5,
+    0.5,
+    1,
+    0.93
+   ],
+   "number": "2",
+   "title": "The spiky flap",
+   "body": "The skin under the chin is called a dewlap. It helps the iguana control its body heat."
+  },
+  {
+   "type": "closing",
+   "image": "g_full.jpg",
+   "title": "Did you guess right?",
+   "credit": [
+    "Iguana, Venezuela, 2012",
+    "Photo: Wilfredo Rodríguez (Wilfredor)",
+    "CC0, via Wikimedia Commons"
+   ]
+  }
+ ]
+}

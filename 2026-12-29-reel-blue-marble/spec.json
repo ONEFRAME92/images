@@ -1,0 +1,76 @@
+{
+ "seed": 1,
+ "scenes": [
+  {
+   "image": "w_s.jpg",
+   "title": "What is wrong with this Earth?",
+   "a": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "b": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "sec": 2.4
+  },
+  {
+   "image": "w_s.jpg",
+   "title": "Nothing. It was shot like this.",
+   "a": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ],
+   "b": [
+    0.2,
+    0.2,
+    0.95,
+    1
+   ],
+   "sec": 2.5,
+   "body": "Apollo 17, 1972. South was on top."
+  },
+  {
+   "image": "w_n.jpg",
+   "title": "Then it was turned around.",
+   "a": [
+    0.15,
+    0.05,
+    0.85,
+    0.9
+   ],
+   "b": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "sec": 2.4,
+   "body": "So that we would recognize it."
+  },
+  {
+   "image": "w_af.jpg",
+   "title": "There is no up in space.",
+   "a": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "b": [
+    0.05,
+    0.05,
+    0.85,
+    0.85
+   ],
+   "sec": 2.6,
+   "body": "Send this to someone who needs to hear it."
+  }
+ ]
+}

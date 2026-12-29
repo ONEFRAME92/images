@@ -4,7 +4,7 @@ Instagram art page @oneframeactive (display name OneFrame). English only. Real a
 Metricool brand id 9338499, timezone Europe/Berlin. All work happens on the branch `posts`.
 
 ## 1. Find the slot
-The owner ordered posts every 2 hours until 23:00 on 2026-12-28, Berlin time: 15:00, 17:00, 19:00, 21:00, 23:00. All five are built and scheduled. After that the series is over: create nothing until the owner orders more.
+Owner's rule since 2026-12-29: 4 posts a day, spread over the daytime (about 10:00, 13:00, 17:00, 20:00 Berlin): 2 reels and 2 carousels. Reels 8 to 15 seconds, built with tools/reel.py, always with a NEW picture, never one from an existing post. Metricool free plan: 20 published posts per calendar month.
 Read history.json and getScheduledPosts (today to +2 days). Take the first slot that is at least 20 minutes
 away and has no post. If the next two slots are both filled, stop: nothing to do. Never fill more than one slot per run. Exception: if an earlier run failed and two slots are empty, fill the nearest one first.
 
